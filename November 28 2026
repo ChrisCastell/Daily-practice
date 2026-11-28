@@ -1,0 +1,3 @@
+def discount_calculator(price):
+   return price - price*0.20
+print(discount_calculator(100))
