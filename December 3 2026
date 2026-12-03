@@ -1,0 +1,13 @@
+sales = [400, 600, 700, 500]
+
+def analyze_sales(sales):
+    totalsales = sum(sales)
+    salesitems = len(sales)
+    averagesales = totalsales / salesitems
+
+    if averagesales >= 500:
+        return "Good performance"
+    else:
+        return "Low performance"
+
+print(analyze_sales(sales))
