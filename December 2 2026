@@ -1,0 +1,5 @@
+def classify_price(price):
+   if price<50:
+      return("Cheap")
+   else:
+      return("Expensive")
